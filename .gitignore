@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.exe
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.chm
+*.cmd
+*.bat
+*.ps1
+# NuGet
+packages/
+*.nupkg
